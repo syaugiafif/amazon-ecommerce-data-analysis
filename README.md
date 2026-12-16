@@ -15,4 +15,4 @@ Python, pandas, Matplotlib, Seaborn
 - Revenue peaked in July 2026
 
 ## Full Story
-[Read on Medium](LINK_ARTIKEL_MEDIUM)
+[Read on Medium](https://medium.com/@syaugiafif16/my-first-data-analyst-project-analyzing-amazon-sales-with-python-7de7eca2a1d9)
